@@ -7,5 +7,9 @@ When you have finished merging master into a branch and updating the theme, conf
 
 From there, one of us will claim the issue and go ahead and build the collection/update the website. 
 
+I made a sample update issue here: <https://github.com/uidaholib/collectionbuilder-cdm-template/issues/85>
+
+Feel free to copy and paste. 
+
 If you finish several collections at the same time, just list all the names of the collections. 
 
